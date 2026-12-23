@@ -2,6 +2,9 @@
 
 > **안내:** 본 저장소는 **AlgoPulse**의 주요 기능과 실행 화면을 소개하기 위한 **쇼케이스(Showcase) 저장소**입니다. 실제 전체 코드는 별도의 비공개 저장소에서 관리하고 있습니다.
 
+<img width="545" height="135" alt="04_algopulse_arcade_bevel_animated" src="https://github.com/user-attachments/assets/9623cbdc-a293-474a-8cf7-a58b9f437a3a" />
+
+
 **`Agent-Reach`와 AI를 결합해 내 SNS 계정의 추천 알고리즘을 역분석하고, 실시간 트렌드 기반 콘텐츠 공략 가이드를 도출하는 Zero-Trust 로컬 데스크톱 애플리케이션**
 
 ![AlgoPulse 시연 영상](docs/demo.gif)
