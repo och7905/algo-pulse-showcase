@@ -129,3 +129,11 @@ algo-pulse/
 ├── docs/                 # README 스크린샷 및 시연 미디어 자산
 └── README.md             # 프로젝트 문서
 ```
+
+---
+
+## 8. 라이선스
+
+Copyright (c) 2026 och7905. **All Rights Reserved.**
+
+본 저장소의 모든 문서, 이미지, 시연 GIF 및 관련 AlgoPulse 소프트웨어의 저작권은 **och7905**에게 있으며, 저작권자의 사전 서면 동의 없는 무단 복제, 수정, 재배포 및 상업적 이용을 금지합니다. 자세한 내용은 [LICENSE](./LICENSE) 파일을 참고해 주세요.
